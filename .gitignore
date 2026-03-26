@@ -1,0 +1,10 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python cache / virtual env
+__pycache__/
+*.pyc
+.venv/
+venv/
